@@ -9,3 +9,7 @@
 ## FLOSS
 - [FLOSS vs FOSS](https://www.gnu.org/philosophy/floss-and-foss.en.html)
 - [FREE Software](https://www.gnu.org/philosophy/free-sw.en.html)
+
+# PEOPLE
+
+- [Ryan Kuo](https://rkuo.net/About)
